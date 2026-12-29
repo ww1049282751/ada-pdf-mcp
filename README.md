@@ -165,6 +165,10 @@ For teams that prefer browser-local GUI workflows, WordPress publishing, or full
 - **CivicReflow** — Browser-local PDF accessibility triage workbench and WordPress WCAG 2.1 AA reflow toolkit: https://civicreflow.crisplo.com
 - **ACRDraft** — Local Chrome/Edge extension and enterprise workflow for WCAG 2.1 Accessibility Conformance Reports (`.docx` & OpenACR VPAT): https://acrdraft.crisplo.com
 
+## MCP Directory & Inspector
+
+Listed in the [Glama MCP Server Directory](https://glama.ai/mcp/servers) (`ww1049282751/ada-pdf-mcp`), where you can inspect server metadata and test MCP tool schemas interactively via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ---
 
 ## Development & Verification
