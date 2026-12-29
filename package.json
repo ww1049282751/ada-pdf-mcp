@@ -1,0 +1,70 @@
+{
+  "name": "@crisplo/ada-pdf-mcp",
+  "mcpName": "com.crisplo/ada-pdf-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-cost, zero-upload local MCP server (stdio JSON-RPC) for deterministic ISO 14289-1 PDF/UA accessibility auditing, DOJ ADA Title II three-bucket triage, and WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ww1049282751/ada-pdf-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ww1049282751/ada-pdf-mcp/issues"
+  },
+  "bin": {
+    "crisplo-ada-pdf-mcp": "./bin/cli.js",
+    "ada-pdf-mcp": "./bin/cli.js"
+  },
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./tools": "./src/tools.js",
+    "./gutenberg": "./src/gutenberg-blocks.js",
+    "./source-loader": "./src/source-loader.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "vendor/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test tests/*.test.js",
+    "check:syntax": "node --check bin/cli.js && node --check src/engine.js && node --check src/source-loader.js && node --check src/gutenberg-blocks.js && node --check src/tools.js && node --check src/server.js && node --check scripts/sync-vendor.mjs",
+    "prepack": "node scripts/sync-vendor.mjs copy",
+    "postpack": "node scripts/sync-vendor.mjs clean"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "ada-title-ii",
+    "wcag",
+    "wcag-2-1",
+    "pdf-ua",
+    "iso-14289-1",
+    "accessibility",
+    "pdf-audit",
+    "html-reflow",
+    "gutenberg",
+    "wordpress",
+    "claude-desktop",
+    "cursor",
+    "windsurf",
+    "crisplo"
+  ],
+  "author": "Crisplo",
+  "homepage": "https://civicreflow.crisplo.com",
+  "license": "MIT",
+  "dependencies": {}
+}
