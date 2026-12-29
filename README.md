@@ -4,6 +4,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20Runtime-059669)](#security-and-hardening)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ww1049282751-ada-pdf-mcp-bb68c48c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ww1049282751-ada-pdf-mcp-bb68c48c)
+
 
 Local, zero-dependency **Model Context Protocol (MCP)** server (`stdio` JSON-RPC 2.0) for deterministic **ISO 14289-1 (PDF/UA)** structural accessibility auditing, **U.S. DOJ ADA Title II** three-bucket triage, `$5–$25/page` manual vendor cost estimation, and single-column **WCAG 2.1 AA HTML5 + WordPress Gutenberg** reflow.
 
