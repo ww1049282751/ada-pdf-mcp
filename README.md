@@ -1,5 +1,6 @@
 # ada-pdf-mcp (`@crisplo/ada-pdf-mcp`)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/ww1049282751/ada-pdf-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ww1049282751/ada-pdf-mcp)
 [![MCP stdio](https://img.shields.io/badge/MCP-stdio%20JSON--RPC%202.0-111827)](https://modelcontextprotocol.io)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20Runtime-059669)](#security-and-hardening)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933)](https://nodejs.org)
@@ -209,7 +210,7 @@ Need a visual browser workflow or full WordPress/enterprise batch remediation? S
 
 ## MCP Directory & Inspector
 
-Listed in the [Glama MCP Server Directory](https://glama.ai/mcp/servers) (`ww1049282751/ada-pdf-mcp`), where you can inspect server metadata and test MCP tool schemas interactively via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+Listed in the [Glama MCP Server Directory (`ww1049282751/ada-pdf-mcp`)](https://glama.ai/mcp/servers/ww1049282751/ada-pdf-mcp), where you can inspect server metadata, quality score, and test MCP tool schemas interactively via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 
