@@ -11,15 +11,15 @@ Runs 100% locally on Node.js 20+ with no cloud server, no file uploads, and no p
 
 ---
 
-## 30-Second Quick Start
+## 10-Second Quick Start
 
-Verify the CLI directly (no global install needed):
+Verify the server in one line (zero global install, zero API key):
 
 ```bash
 npx -y github:ww1049282751/ada-pdf-mcp --version
 ```
 
-### Claude Desktop (`claude_desktop_config.json`)
+### Claude Desktop (`claude_desktop_config.json`) & Antigravity (`mcp_config.json`)
 
 ```json
 {
@@ -32,7 +32,7 @@ npx -y github:ww1049282751/ada-pdf-mcp --version
 }
 ```
 
-### Cursor / Windsurf / Antigravity (`mcp.json`)
+### Cursor (`.cursor/mcp.json`)
 
 Use `--allowed-dir` (repeatable) to sandbox local `filePath` reads to specific folders with `realpath` symlink-escape protection:
 
@@ -47,6 +47,20 @@ Use `--allowed-dir` (repeatable) to sandbox local `filePath` reads to specific f
         "--allowed-dir",
         "/path/to/your/pdfs"
       ]
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "ada-pdf-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github:ww1049282751/ada-pdf-mcp"]
     }
   }
 }
@@ -74,11 +88,22 @@ Inspects ISO 14289-1 structural tags (`/StructTreeRoot`, `/MarkInfo`, `/Marked`,
 }
 ```
 
-**Output (abridged)**
+**Real Terminal Output (`audit_pdf_accessibility` on a 1-page untagged municipal agenda PDF)**
+
+```bash
+# Invoking local stdio MCP server via JSON-RPC 2.0 (tools/call -> audit_pdf_accessibility)
+$ npx -y github:ww1049282751/ada-pdf-mcp
+```
 
 ```json
 {
   "status": "audited",
+  "source": {
+    "sourceType": "local_file",
+    "source": "city-council-agenda-2026.pdf",
+    "byteLength": 984,
+    "fetchDurationMs": 3.03
+  },
   "triage": {
     "bucket": "action_required_digital",
     "label": "Clean Single-Column Digital PDF (Fast HTML5/Gutenberg Reflow Candidate)",
@@ -86,14 +111,24 @@ Inspects ISO 14289-1 structural tags (`/StructTreeRoot`, `/MarkInfo`, `/Marked`,
     "complianceDeadlineReference": "2027-04-26"
   },
   "iso14289Audit": {
-    "pageCount": 2,
+    "pdfVersion": "1.7",
+    "pageCount": 1,
     "structuralChecksPassed": false,
     "signals": {
       "hasStructTreeRoot": false,
       "hasMarkInfo": false,
+      "isMarkedTrue": false,
       "hasLang": false,
-      "hasTitle": false
+      "hasTitle": false,
+      "displayDocTitle": false,
+      "declaresPdfUa": false
     },
+    "structuralIssues": [
+      "Missing /StructTreeRoot (untagged PDF; screen readers lack logical reading structure).",
+      "Missing /MarkInfo << /Marked true >> declaration required by PDF/UA (ISO 14289-1).",
+      "Missing document /Lang attribute (WCAG 2.1 SC 3.1.1 Language of Page).",
+      "Missing document /Title metadata (WCAG 2.1 SC 2.4.2 Page Titled)."
+    ],
     "isEncrypted": false,
     "isLikelyScanned": false,
     "hasComplexTables": false,
@@ -101,8 +136,15 @@ Inspects ISO 14289-1 structural tags (`/StructTreeRoot`, `/MarkInfo`, `/Marked`,
   },
   "costEstimate": {
     "benchmarkRateUsdPerPage": "$5–$25/page",
-    "estimatedManualVendorCostFormatted": "$10–$30",
-    "savingsBillSummary": "Estimated $10–$30 manual vendor remediation cost ($5–$15/page × 2 page(s)) potentially avoidable via local WCAG 2.1 AA HTML5/WordPress reflow + human spot-check."
+    "estimatedManualVendorCostFormatted": "$5–$12",
+    "savingsBillSummary": "Estimated $5–$12 manual vendor remediation cost ($5–$12/page × 1 page(s)) potentially avoidable via local WCAG 2.1 AA HTML5/WordPress reflow + human spot-check."
+  },
+  "auditDurationMs": 2.34,
+  "metadata": {
+    "server": "crisplo-ada-pdf-mcp",
+    "version": "1.0.0",
+    "executionMode": "local_zero_cost_deterministic",
+    "externalPaidApiCalls": 0
   }
 }
 ```
@@ -160,10 +202,10 @@ Scanned image-only, encrypted, multi-column, or complex-table PDFs are never for
 
 ## Web & Enterprise Companion Tools
 
-For teams that prefer browser-local GUI workflows, WordPress publishing, or full VPAT/ACR documentation without running a CLI:
+Need a visual browser workflow or full WordPress/enterprise batch remediation? See **[ACRDraft](https://acrdraft.crisplo.com)** (`https://acrdraft.crisplo.com`) & **[CivicReflow](https://civicreflow.crisplo.com)** (`https://civicreflow.crisplo.com`):
 
-- **CivicReflow** — Browser-local PDF accessibility triage workbench and WordPress WCAG 2.1 AA reflow toolkit: https://civicreflow.crisplo.com
-- **ACRDraft** — Local Chrome/Edge extension and enterprise workflow for WCAG 2.1 Accessibility Conformance Reports (`.docx` & OpenACR VPAT): https://acrdraft.crisplo.com
+- **ACRDraft** — Browser-local WCAG 2.1 Accessibility Conformance Report (`.docx` & OpenACR VPAT) drafting extension and enterprise workflow: https://acrdraft.crisplo.com
+- **CivicReflow** — Zero-upload browser-local PDF accessibility triage workbench and WordPress WCAG 2.1 AA batch reflow plugin: https://civicreflow.crisplo.com
 
 ## MCP Directory & Inspector
 
