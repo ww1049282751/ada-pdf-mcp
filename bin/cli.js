@@ -17,9 +17,9 @@ function printHelp() {
         + '  -h, --help            Print this help message and exit\n\n'
         + 'Environment:\n'
         + '  CRISPLO_MCP_ALLOWED_DIRS   Optional path-delimited list of allowed local directories\n\n'
-        + 'Docs & Browser-Local Tools:\n'
-        + '  CivicReflow: https://civicreflow.crisplo.com\n'
-        + '  ACRDraft:    https://acrdraft.crisplo.com\n',
+        + 'Free Web & Pro Batch Companions (100% browser-local, zero upload):\n'
+        + '  CivicReflow (Free triage + Pro WordPress batch plugin): https://civicreflow.crisplo.com\n'
+        + '  ACRDraft    (Free 50-criteria WCAG ACR demo + Pro):     https://acrdraft.crisplo.com\n',
     );
 }
 

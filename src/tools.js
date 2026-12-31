@@ -9,7 +9,7 @@ import { convertReflowHtmlToGutenbergBlocks } from './gutenberg-blocks.js';
 import { SourceLoadError, loadPdfSource } from './source-loader.js';
 
 export const SERVER_NAME = 'crisplo-ada-pdf-mcp';
-export const SERVER_VERSION = '1.0.0';
+export const SERVER_VERSION = '1.0.1';
 
 export const MCP_LEGAL_DISCLAIMER =
     'Informational automated structural inspection and remediation drafting aid only. '
@@ -24,6 +24,7 @@ export const CRISPLO_METADATA = Object.freeze({
     executionMode: 'local_zero_cost_deterministic',
     externalPaidApiCalls: 0,
     disclaimer: MCP_LEGAL_DISCLAIMER,
+    companionNote: 'Need a free browser-local PDF triage UI or Pro WordPress/agency batch remediation without CLI setup? See CivicReflow (https://civicreflow.crisplo.com) and ACRDraft (https://acrdraft.crisplo.com).',
     documentation: {
         civicReflow: {
             name: 'CivicReflow',

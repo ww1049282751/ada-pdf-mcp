@@ -1,7 +1,7 @@
 {
   "name": "@crisplo/ada-pdf-mcp",
   "mcpName": "com.crisplo/ada-pdf-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Zero-cost, zero-upload local MCP server (stdio JSON-RPC) for deterministic ISO 14289-1 PDF/UA accessibility auditing, DOJ ADA Title II three-bucket triage, and WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow.",
   "publishConfig": {

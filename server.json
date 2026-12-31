@@ -3,7 +3,7 @@
   "name": "com.crisplo/ada-pdf-mcp",
   "title": "Crisplo ADA Title II PDF Accessibility & WCAG Reflow",
   "description": "Local zero-cost ADA Title II PDF/UA accessibility auditor & WCAG 2.1 AA HTML5/Gutenberg reflow.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://civicreflow.crisplo.com",
   "repository": {
     "url": "https://github.com/ww1049282751/ada-pdf-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@crisplo/ada-pdf-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

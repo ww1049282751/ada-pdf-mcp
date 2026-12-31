@@ -201,16 +201,18 @@ Scanned image-only, encrypted, multi-column, or complex-table PDFs are never for
 
 ---
 
-## Web & Enterprise Companion Tools
+## Web & Pro Batch Companion Tools
 
-Need a visual browser workflow or full WordPress/enterprise batch remediation? See **[ACRDraft](https://acrdraft.crisplo.com)** (`https://acrdraft.crisplo.com`) & **[CivicReflow](https://civicreflow.crisplo.com)** (`https://civicreflow.crisplo.com`):
+Need a free browser-local visual workflow or Pro WordPress/agency batch remediation with zero file upload?
 
-- **ACRDraft** — Browser-local WCAG 2.1 Accessibility Conformance Report (`.docx` & OpenACR VPAT) drafting extension and enterprise workflow: https://acrdraft.crisplo.com
-- **CivicReflow** — Zero-upload browser-local PDF accessibility triage workbench and WordPress WCAG 2.1 AA batch reflow plugin: https://civicreflow.crisplo.com
+- **CivicReflow** — Free browser-local PDF accessibility triage workbench & optional Pro WordPress WCAG 2.1 AA batch reflow plugin: https://civicreflow.crisplo.com
+- **ACRDraft** — Free 50-criteria browser-local WCAG 2.1 ACR demo & optional Pro `.docx` / OpenACR export extension: https://acrdraft.crisplo.com
 
 ## MCP Directory & Inspector
 
-Listed in the [Glama MCP Server Directory (`ww1049282751/ada-pdf-mcp`)](https://glama.ai/mcp/servers/ww1049282751/ada-pdf-mcp), where you can inspect server metadata, quality score, and test MCP tool schemas interactively via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/ww1049282751/ada-pdf-mcp)
+
+Listed on [Glama MCP Server Directory (`ww1049282751/ada-pdf-mcp`)](https://glama.ai/mcp/servers/ww1049282751/ada-pdf-mcp) and [mcpservers.org](https://mcpservers.org/servers/ww1049282751/ada-pdf-mcp), where you can inspect server metadata, quality score, and test MCP tool schemas interactively via [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ---
 

@@ -162,6 +162,7 @@ test('MCP Stdio E2E: full subprocess lifecycle (initialize, tools/list, clean PD
         assert.ok(auditData.costEstimate.potentialLocalReflowSavingsUsd.min >= 5);
         assert.equal(auditData.metadata.documentation.civicReflow.url, 'https://civicreflow.crisplo.com');
         assert.equal(auditData.metadata.documentation.acrDraft.url, 'https://acrdraft.crisplo.com');
+        assert.match(auditData.metadata.companionNote, /civicreflow\.crisplo\.com/);
         assert.match(auditData.metadata.disclaimer, /does NOT constitute legal advice/i);
         assert.ok(!auditRes.result.content[0].text.includes('$0.40/doc'));
 
@@ -352,7 +353,7 @@ test('MCP Stdio E2E: enforces --allowed-dir sandbox in subprocess and supports -
         proc.stdout.on('data', (d) => { out += d.toString('utf8'); });
         proc.once('exit', (code) => (code === 0 ? resolve(out.trim()) : reject(new Error(`exit ${code}`))));
     });
-    assert.equal(versionOut, '1.0.0');
+    assert.equal(versionOut, '1.0.1');
 
     // 校验空白 --allowed-dir 与空白 CRISPLO_MCP_ALLOWED_DIRS 严格 fail-closed（退出码 2）
     for (const [args, env] of [
